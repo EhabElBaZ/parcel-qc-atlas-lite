@@ -28,7 +28,7 @@ class ParcelQcLiteDialog(QDialog):
     def __init__(self, iface, parent=None):
         super().__init__(parent)
         self.iface = iface
-        self.setWindowTitle("Parcel QC & Atlas Lite v1.0.1")
+        self.setWindowTitle("Parcel QC & Atlas Lite v1.0.2")
         self.resize(520, 420)
         lay = QVBoxLayout(self)
 
