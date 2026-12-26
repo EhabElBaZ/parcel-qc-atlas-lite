@@ -28,7 +28,7 @@ class ParcelQcLiteDialog(QDialog):
     def __init__(self, iface, parent=None):
         super().__init__(parent)
         self.iface = iface
-        self.setWindowTitle("Parcel QC & Atlas Lite v1.0.0")
+        self.setWindowTitle("Parcel QC & Atlas Lite v1.0.1")
         self.resize(520, 420)
         lay = QVBoxLayout(self)
 
@@ -58,7 +58,7 @@ class ParcelQcLiteDialog(QDialog):
 
     def _active_poly_layer(self) -> QgsVectorLayer | None:
         lyr = self.iface.activeLayer()
-        if not isinstance(lyr, QgsVectorLayer) or lyr.geometryType() != QgsWkbTypes.PolygonGeometry:
+        if not isinstance(lyr, QgsVectorLayer) or lyr.geometryType() != QgsWkbTypes.GeometryType.PolygonGeometry:
             QMessageBox.warning(self, "Select Polygon Layer", "Please select a polygon vector layer first.")
             return None
         return lyr
