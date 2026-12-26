@@ -2,7 +2,8 @@
 name=Parcel QC & Atlas Lite
 qgisMinimumVersion=3.28
 description=Audit polygon layers for topology errors, overlaps, slivers, duplicate IDs, and null attributes; export quick HTML/SVG parcel atlas sheets (up to 5 sheets in Lite).
-version=1.0.1
+version=1.0.2
+qgisMaximumVersion=4.99
 author=Ehab ElBaz
 email=thequantomist@gmail.com
 about=Free Lite edition for fast polygon geometry QC inspection and quick parcel atlas sheets. Upgrade to Pro for one-click auto-fix and unlimited batch export.
@@ -16,5 +17,4 @@ icon=icon.png
 experimental=False
 deprecated=False
 license=GPL-2.0-or-later
-supportsQt6=True
-changelog=1.0.1 - Use fully-scoped QgsWkbTypes.GeometryType.PolygonGeometry enum for Qt6 compatibility.
+changelog=1.0.2 - Set qgisMaximumVersion=4.99 for QGIS 4 / Qt6 readiness and remove deprecated supportsQt6 flag.
