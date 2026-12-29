@@ -18,7 +18,7 @@ from qgis.core import (
 )
 
 LITE_ATLAS_LIMIT = 5
-PRO_STORE_URL = "https://ehabelbaz.gumroad.com/l/parcel-qc-atlas-pro"
+PRO_STORE_URL = "https://thequantomist.gumroad.com/l/parcel-qc-atlas-pro"
 
 
 def _metric_area(geom, layer_crs, da: QgsDistanceArea) -> float:
